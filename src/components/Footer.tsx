@@ -9,7 +9,7 @@ const Footer = () => {
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
               <Music2 className="h-8 w-8 text-indigo-400" />
-              <span className="font-bold text-xl">Vivace Music School Kenya</span>
+              <span className="font-bold text-xl">Vivace School of Music</span>
             </div>
             <p className="text-gray-400">
               Inspiring musical excellence through education and innovation.
@@ -54,7 +54,7 @@ const Footer = () => {
         </div>
 
         <div className="mt-8 pt-8 border-t border-gray-800 text-center text-gray-400">
-          <p>&copy; {new Date().getFullYear()} Vivace Music School. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Vivace School of Music. All rights reserved.</p>
           <p> Powered by DiversiWorks Times Group</p>
         </div>
       </div>
