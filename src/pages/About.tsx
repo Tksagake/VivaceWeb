@@ -42,7 +42,7 @@ const About = () => {
         >
           <h1 className="text-4xl font-bold text-gray-900 mb-6">Our Mission</h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            At Vivace Music School, we believe in nurturing musical talent through personalized education,
+            At Vivace School of Music, we believe in nurturing musical talent through personalized education,
             fostering creativity, and building a supportive community of musicians.
           </p>
         </motion.div>
